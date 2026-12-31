@@ -1,0 +1,12 @@
+{
+ "codice": 2,
+ "nome": "1.1.0",
+ "url": "https://raw.githubusercontent.com/sgenovese37-lang/rc-mayhem-aggiornamenti/main/RC-Mayhem-1.1.0.apk",
+ "sha256": "7eda0c0f3375d8bc1e2f1363688f19e2d411c9f50ce3716ef75742c0b13f5a95",
+ "novita": [
+  "Cinque auto nuove: Cinquina, Lince, Kobra, Barone e Kaiser",
+  "Menu principale dopo il filmato",
+  "Motori con marce e voce diversa per ogni auto",
+  "Nuova icona"
+ ]
+}
