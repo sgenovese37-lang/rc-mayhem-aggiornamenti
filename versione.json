@@ -1,12 +1,12 @@
 {
- "codice": 2,
- "nome": "1.1.0",
- "url": "https://raw.githubusercontent.com/sgenovese37-lang/rc-mayhem-aggiornamenti/main/RC-Mayhem-1.1.0.apk",
- "sha256": "7eda0c0f3375d8bc1e2f1363688f19e2d411c9f50ce3716ef75742c0b13f5a95",
+ "codice": 3,
+ "nome": "1.2.0",
+ "url": "https://raw.githubusercontent.com/sgenovese37-lang/rc-mayhem-aggiornamenti/main/RC-Mayhem-1.2.0.apk",
+ "sha256": "8e8ebac50221a273d685a09308d4e444c0aa7733ed0f38ac98dcfd040398d09f",
  "novita": [
-  "Cinque auto nuove: Cinquina, Lince, Kobra, Barone e Kaiser",
-  "Menu principale dopo il filmato",
-  "Motori con marce e voce diversa per ogni auto",
-  "Nuova icona"
+  "Guida facilitata: l'auto resta in strada e rallenta da sola (si regola in Opzioni)",
+  "Polizia: inseguimenti in città con tre livelli di ricercato e due missioni nuove",
+  "Danni visibili: graffi, ammaccature e paraurti che si staccano",
+  "Vibrazione, telecamera più viva e avversari più corretti"
  ]
 }
